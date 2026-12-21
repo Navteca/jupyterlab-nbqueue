@@ -1,6 +1,6 @@
 # jupyterlab_nbqueue
 
-[![Github Actions Status](https://github.com/Navteca/jupyterlab-nbqueue.git/workflows/Build/badge.svg)](https://github.com/Navteca/jupyterlab-nbqueue.git/actions/workflows/build.yml)[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Navteca/jupyterlab-nbqueue.git/main?urlpath=lab)
+[![Github Actions Status](https://github.com/Navteca/jupyterlab-nbqueue/workflows/Build/badge.svg)](https://github.com/Navteca/jupyterlab-nbqueue/actions/workflows/build.yml)[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Navteca/jupyterlab-nbqueue/main?urlpath=lab)
 A JupyterLab extension for queuing notebooks executions.
 
 This extension is composed of a Python package named `jupyterlab_nbqueue`
