@@ -7,9 +7,9 @@
     "jupyterlab",
     "jupyterlab-extension"
   ],
-  "homepage": "https://github.com/Navteca/jupyterlab-nbqueue.git",
+  "homepage": "https://github.com/Navteca/jupyterlab-nbqueue",
   "bugs": {
-    "url": "https://github.com/Navteca/jupyterlab-nbqueue.git/issues"
+    "url": "https://github.com/Navteca/jupyterlab-nbqueue/issues"
   },
   "license": "BSD-3-Clause",
   "author": {
@@ -25,7 +25,7 @@
   "style": "style/index.css",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Navteca/jupyterlab-nbqueue.git.git"
+    "url": "https://github.com/Navteca/jupyterlab-nbqueue.git"
   },
   "scripts": {
     "build": "jlpm build:lib && jlpm build:labextension:dev",
