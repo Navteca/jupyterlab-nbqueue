@@ -9,11 +9,11 @@ import { RunContextType } from './runs';
 import { IRun } from './CustomProps';
 import '../../node_modules/bootstrap/dist/css/bootstrap.min.css';
 
-interface Props {
+interface IProps {
   run: IRun;
 }
 
-export const RunComponent: React.FC<Props> = ({ run }): JSX.Element => {
+export const RunComponent: React.FC<IProps> = ({ run }): JSX.Element => {
   const { deleteRunFromList, getRunsList } = useContext(
     RunContext
   ) as RunContextType;

@@ -17,7 +17,7 @@ export interface IRun {
   message?: string;
 }
 
-export interface IRunsProps extends Array<IRun> {}
+export type IRunsProps = Array<IRun>;
 
 export interface IObjectToRunArgs {
   bucket: string;
